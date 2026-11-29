@@ -174,6 +174,174 @@
     "duree_estimee_s": 1800,
     "distance_estimee_km": 4.7
    }
+  ],
+  "2026-11-23": [
+   {
+    "id": "2026-11-23-petite",
+    "type": "petite",
+    "sous_type": "ef",
+    "titre": "Footing + lignes droites",
+    "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression. Les lignes droites entretiennent une foulée rapide sans fatiguer.",
+    "pourquoi": "Ajouter du volume facile entre les séances dures, et récupérer de la précédente.",
+    "reussite": "Cardio entre 133 et 158 bpm. Tu dois pouvoir parler en phrases complètes.",
+    "etapes": [
+     {
+      "k": "continu",
+      "duree_s": 2400,
+      "zone": "ef",
+      "allure": null,
+      "label": "40 min en endurance",
+      "fc": [
+       133,
+       158
+      ]
+     },
+     {
+      "k": "repeat",
+      "fois": 6,
+      "etapes": [
+       {
+        "k": "effort",
+        "duree_s": 20,
+        "zone": "libre",
+        "allure": null,
+        "label": "20 s vite et relâché"
+       },
+       {
+        "k": "recup",
+        "duree_s": 40,
+        "zone": null,
+        "allure": null,
+        "label": "40 s trot"
+       }
+      ]
+     }
+    ],
+    "semaine": 2,
+    "cycle": 1,
+    "sem_cycle": 2,
+    "semaine_debut": "2026-11-23",
+    "allegee": false,
+    "optionnelle": false,
+    "duree_estimee_s": 2760,
+    "distance_estimee_km": 7.2
+   },
+   {
+    "id": "2026-11-23-allure",
+    "type": "allure",
+    "sous_type": "seuil",
+    "titre": "Seuil · 3 × 6 min",
+    "travail": "Seuil : l'allure la plus rapide que tu peux tenir longtemps. C'est le moteur du 10 km.",
+    "pourquoi": "Semaine 2 du cycle : des efforts plus longs, un peu moins vite que la VMA.",
+    "reussite": "Blocs entre 4:41–4:49/km, souffle contrôlé : tu peux encore dire quelques mots.",
+    "etapes": [
+     {
+      "k": "echauffement",
+      "duree_s": 900,
+      "zone": "ef",
+      "allure": null,
+      "label": "15 min d'échauffement"
+     },
+     {
+      "k": "repeat",
+      "fois": 3,
+      "etapes": [
+       {
+        "k": "effort",
+        "duree_s": 360,
+        "zone": "seuil",
+        "allure": [
+         289,
+         281
+        ],
+        "label": "6 min"
+       },
+       {
+        "k": "recup",
+        "duree_s": 120,
+        "zone": null,
+        "allure": null,
+        "label": "2 min trot"
+       }
+      ]
+     },
+     {
+      "k": "retour",
+      "duree_s": 600,
+      "zone": "ef",
+      "allure": null,
+      "label": "10 min de retour au calme"
+     }
+    ],
+    "semaine": 2,
+    "cycle": 1,
+    "sem_cycle": 2,
+    "semaine_debut": "2026-11-23",
+    "allegee": false,
+    "optionnelle": false,
+    "duree_estimee_s": 2940,
+    "distance_estimee_km": 8.6
+   },
+   {
+    "id": "2026-11-23-longue",
+    "type": "longue",
+    "sous_type": "ef",
+    "titre": "Sortie longue",
+    "travail": "Endurance : pouvoir tenir 10 km à fond sans faiblir sur la fin.",
+    "pourquoi": "Fin de semaine : on allonge un peu à chaque fois, toujours à allure facile.",
+    "reussite": "Régulier du début à la fin, cardio entre 133 et 158 bpm.",
+    "etapes": [
+     {
+      "k": "continu",
+      "duree_s": 3600,
+      "zone": "ef",
+      "allure": null,
+      "label": "60 min en endurance",
+      "fc": [
+       133,
+       158
+      ]
+     }
+    ],
+    "semaine": 2,
+    "cycle": 1,
+    "sem_cycle": 2,
+    "semaine_debut": "2026-11-23",
+    "allegee": false,
+    "optionnelle": false,
+    "duree_estimee_s": 3600,
+    "distance_estimee_km": 9.5
+   },
+   {
+    "id": "2026-11-23-bonus",
+    "type": "bonus",
+    "sous_type": "ef",
+    "titre": "Footing bonus",
+    "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression.",
+    "pourquoi": "Ajouter du volume facile entre les séances dures, et récupérer de la précédente.",
+    "reussite": "Cardio entre 133 et 158 bpm. Tu dois pouvoir parler en phrases complètes.",
+    "etapes": [
+     {
+      "k": "continu",
+      "duree_s": 1800,
+      "zone": "ef",
+      "allure": null,
+      "label": "30 min en endurance",
+      "fc": [
+       133,
+       158
+      ]
+     }
+    ],
+    "semaine": 2,
+    "cycle": 1,
+    "sem_cycle": 2,
+    "semaine_debut": "2026-11-23",
+    "allegee": false,
+    "optionnelle": true,
+    "duree_estimee_s": 1800,
+    "distance_estimee_km": 4.8
+   }
   ]
  }
 }

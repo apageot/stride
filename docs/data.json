@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-11-29T14:26",
- "aujourdhui": "2026-11-29",
+ "genere_le": "2026-11-29T23:13",
+ "aujourdhui": "2026-11-30",
  "objectif": {
   "temps": "45:00",
   "distance_km": 10,
@@ -2959,6 +2959,124 @@
     }
    ],
    "libres": []
+  },
+  {
+   "num": 4,
+   "cycle": 1,
+   "sem_cycle": 4,
+   "debut": "2026-12-07",
+   "fin": "2026-12-13",
+   "label": "Allégée + test",
+   "allegee": true,
+   "km_prevus": 21.7,
+   "km_faits": 0,
+   "seances": [
+    {
+     "sous_type": "ef",
+     "titre": "Footing",
+     "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression.",
+     "pourquoi": "Semaine allégée : on garde le rythme sans charger.",
+     "reussite": "Cardio entre 133 et 158 bpm. Tu dois pouvoir parler en phrases complètes.",
+     "etapes": [
+      {
+       "k": "continu",
+       "duree_s": 1800,
+       "zone": "ef",
+       "allure": null,
+       "label": "30 min en endurance",
+       "fc": [
+        133,
+        158
+       ]
+      }
+     ],
+     "id": "2026-12-07-petite",
+     "type": "petite",
+     "optionnelle": false,
+     "semaine": 4,
+     "cycle": 1,
+     "sem_cycle": 4,
+     "semaine_debut": "2026-12-07",
+     "allegee": true,
+     "duree_estimee_s": 1800,
+     "distance_estimee_km": 4.8,
+     "statut": "a_faire"
+    },
+    {
+     "sous_type": "test",
+     "titre": "Test 5 km",
+     "travail": "Mesurer ton niveau pour recalculer toutes tes allures.",
+     "pourquoi": "Semaine allégée : tu arrives reposé, le chrono sera fiable.",
+     "reussite": "Premier km prudent, puis accélère. Après l'échauffement, appuie sur Tour pour lancer les 5 km.",
+     "etapes": [
+      {
+       "k": "echauffement",
+       "duree_s": 900,
+       "zone": "ef",
+       "allure": null,
+       "label": "15 min d'échauffement, puis Tour",
+       "fin_tour": true
+      },
+      {
+       "k": "effort",
+       "distance_m": 5000,
+       "zone": "test",
+       "allure": null,
+       "label": "5 km à fond"
+      },
+      {
+       "k": "retour",
+       "duree_s": 600,
+       "zone": "ef",
+       "allure": null,
+       "label": "10 min de retour au calme"
+      }
+     ],
+     "id": "2026-12-07-allure",
+     "type": "allure",
+     "optionnelle": false,
+     "semaine": 4,
+     "cycle": 1,
+     "sem_cycle": 4,
+     "semaine_debut": "2026-12-07",
+     "allegee": true,
+     "duree_estimee_s": 2825,
+     "distance_estimee_km": 9.0,
+     "statut": "a_faire"
+    },
+    {
+     "sous_type": "ef",
+     "titre": "Sortie longue",
+     "travail": "Endurance : pouvoir tenir 10 km à fond sans faiblir sur la fin.",
+     "pourquoi": "Semaine allégée : sortie raccourcie, le corps assimile.",
+     "reussite": "Régulier du début à la fin, cardio entre 133 et 158 bpm.",
+     "etapes": [
+      {
+       "k": "continu",
+       "duree_s": 3000,
+       "zone": "ef",
+       "allure": null,
+       "label": "50 min en endurance",
+       "fc": [
+        133,
+        158
+       ]
+      }
+     ],
+     "id": "2026-12-07-longue",
+     "type": "longue",
+     "optionnelle": false,
+     "semaine": 4,
+     "cycle": 1,
+     "sem_cycle": 4,
+     "semaine_debut": "2026-12-07",
+     "allegee": true,
+     "duree_estimee_s": 3000,
+     "distance_estimee_km": 7.9,
+     "statut": "a_faire"
+    }
+   ],
+   "libres": []
   }
  ],
  "journal": [
@@ -3000,7 +3118,7 @@
  ],
  "date_course": null,
  "garmin": {
-  "derniere_synchro": "2026-11-29T15:26+01:00",
+  "derniere_synchro": "2026-11-30T00:13+01:00",
   "envoyees": [
    "2026-11-16-allure",
    "2026-11-16-petite",
