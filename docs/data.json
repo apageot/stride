@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-29T23:13",
+ "genere_le": "2026-11-30T17:12",
  "aujourdhui": "2026-11-30",
  "objectif": {
   "temps": "45:00",
@@ -1220,6 +1220,8 @@
    "km_faits": 23.5,
    "seances": [
     {
+     "id": "2026-11-23-petite",
+     "type": "petite",
      "sous_type": "ef",
      "titre": "Footing + lignes droites",
      "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression. Les lignes droites entretiennent une foulée rapide sans fatiguer.",
@@ -1258,14 +1260,12 @@
        ]
       }
      ],
-     "id": "2026-11-23-petite",
-     "type": "petite",
-     "optionnelle": false,
      "semaine": 2,
      "cycle": 1,
      "sem_cycle": 2,
      "semaine_debut": "2026-11-23",
      "allegee": false,
+     "optionnelle": false,
      "duree_estimee_s": 2760,
      "distance_estimee_km": 7.2,
      "statut": "faite",
@@ -1722,6 +1722,8 @@
      }
     },
     {
+     "id": "2026-11-23-allure",
+     "type": "allure",
      "sous_type": "seuil",
      "titre": "Seuil · 3 × 6 min",
      "travail": "Seuil : l'allure la plus rapide que tu peux tenir longtemps. C'est le moteur du 10 km.",
@@ -1766,14 +1768,12 @@
        "label": "10 min de retour au calme"
       }
      ],
-     "id": "2026-11-23-allure",
-     "type": "allure",
-     "optionnelle": false,
      "semaine": 2,
      "cycle": 1,
      "sem_cycle": 2,
      "semaine_debut": "2026-11-23",
      "allegee": false,
+     "optionnelle": false,
      "duree_estimee_s": 2940,
      "distance_estimee_km": 8.6,
      "statut": "faite",
@@ -2261,6 +2261,8 @@
      "ressenti": "ok"
     },
     {
+     "id": "2026-11-23-longue",
+     "type": "longue",
      "sous_type": "ef",
      "titre": "Sortie longue",
      "travail": "Endurance : pouvoir tenir 10 km à fond sans faiblir sur la fin.",
@@ -2279,14 +2281,12 @@
        ]
       }
      ],
-     "id": "2026-11-23-longue",
-     "type": "longue",
-     "optionnelle": false,
      "semaine": 2,
      "cycle": 1,
      "sem_cycle": 2,
      "semaine_debut": "2026-11-23",
      "allegee": false,
+     "optionnelle": false,
      "duree_estimee_s": 3600,
      "distance_estimee_km": 9.5,
      "statut": "faite",
@@ -2743,6 +2743,8 @@
      }
     },
     {
+     "id": "2026-11-23-bonus",
+     "type": "bonus",
      "sous_type": "ef",
      "titre": "Footing bonus",
      "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression.",
@@ -2761,14 +2763,12 @@
        ]
       }
      ],
-     "id": "2026-11-23-bonus",
-     "type": "bonus",
-     "optionnelle": true,
      "semaine": 2,
      "cycle": 1,
      "sem_cycle": 2,
      "semaine_debut": "2026-11-23",
      "allegee": false,
+     "optionnelle": true,
      "duree_estimee_s": 1800,
      "distance_estimee_km": 4.8,
      "statut": "facultative"
@@ -3118,7 +3118,7 @@
  ],
  "date_course": null,
  "garmin": {
-  "derniere_synchro": "2026-11-30T00:13+01:00",
+  "derniere_synchro": "2026-11-30T18:12+01:00",
   "envoyees": [
    "2026-11-16-allure",
    "2026-11-16-petite",
