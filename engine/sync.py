@@ -194,6 +194,15 @@ def main():
     if "date_course" in state:
         cfg["date_course"] = state["date_course"]
     # ressenti envoyé depuis l'app : "id_séance=dur"
+    # séance choisie à la main : "id_activité=id_séance" ou "id_activité=libre"
+    asso = os.getenv("ASSOCIATION", "").strip()
+    if "=" in asso:
+        aid, sid = asso.split("=", 1)
+        state.setdefault("associations", {})
+        if sid == "auto":
+            state["associations"].pop(aid, None)
+        else:
+            state["associations"][aid] = sid
     r = os.getenv("RESSENTI", "").strip()
     if "=" in r:
         sid, val = r.split("=", 1)

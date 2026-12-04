@@ -517,12 +517,49 @@
         <div class="scards">${stepCards(s.etapes)}</div>
       </div>
       ${s.analyse ? bilan(s.analyse, s) : ""}
+      ${assocLink(s, w)}
       ${s.statut === "faite" || s.statut === "manquee" ? "" : `<div class="sendbar"><button class="send ${sent ? "done" : ""}" id="sendBtn">${sent ? "✓ Sur ta montre · renvoyer" : "Envoyer sur la montre"}</button></div>`}
     </div>`;
     const sb = $("#sendBtn");
     if (sb) sb.onclick = () => sendSession(s, sb, "Envoyée · synchronise ta montre");
+    const ab = $("#assocBtn");
+    if (ab) ab.onclick = () => openAssoc(s, w);
     open("#sheet");
   }
+
+  // ---------- corriger l'association sortie ↔ séance ----------
+  let ASSOC = null;
+  const sortieTxt = (o) => `${fmt(o.date, { weekday: "short", day: "numeric" })} · ${String(o.km).replace(".", ",")} km · ${o.min} min`;
+  function assocLink(s, w) {
+    if (!w || !(w.sorties || []).length) return "";
+    if (s.statut === "faite") return `<button class="assoc" id="assocBtn">Pas la bonne séance ?</button>`;
+    if (s.statut === "a_faire" || s.statut === "manquee") return `<button class="assoc" id="assocBtn">Déjà faite ? Choisir la sortie</button>`;
+    return "";
+  }
+  function openAssoc(s, w) {
+    let opts;
+    if (s.statut === "faite") {
+      // cette sortie correspondait à quelle séance ?
+      const aid = s.activite_id;
+      opts = w.seances.filter((x) => x.id !== s.id).map((x) => ({ v: `${aid}=${x.id}`, t: x.titre, d: x.optionnelle ? "Bonus" : "" }))
+        .concat([{ v: `${aid}=libre`, t: "Sortie libre", d: "Hors plan" }]);
+      $("#assocT").textContent = "Cette sortie, c'était…";
+    } else {
+      // quelle sortie de la semaine était cette séance ?
+      opts = w.sorties.map((o) => ({ v: `${o.id}=${s.id}`, t: sortieTxt(o), d: "" }));
+      $("#assocT").textContent = `Ta sortie « ${s.titre} »`;
+    }
+    $("#assocL").innerHTML = opts.map((o) => `<button class="aopt" data-v="${esc(o.v)}"><b>${esc(o.t)}</b>${o.d ? `<span>${esc(o.d)}</span>` : ""}</button>`).join("");
+    open("#assoc");
+  }
+  document.addEventListener("click", async (e) => {
+    const b = e.target.closest(".aopt");
+    if (!b) return;
+    close($("#assoc"));
+    if (data.demo) { toast("Démo · corrigé à la prochaine synchro"); return; }
+    try { if (await dispatch({ association: b.dataset.v })) toast("Corrigé · visible dans ~2 min"); }
+    catch (err) { toast("Échec, vérifie le jeton"); open("#settings"); }
+  });
 
   // ---------- envoi / synchro (workflow GitHub) ----------
   function guessRepo() {

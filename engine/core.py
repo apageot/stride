@@ -84,6 +84,7 @@ def build(cfg: dict, state: dict, activities: list, laps_by_id: dict, today: dat
     vdot0 = best_vdot(cfg["records"])
     frozen = state.get("semaines", {})
     ressentis = state.get("ressentis", {})  # {id_séance: "facile" | "ok" | "dur"}
+    forcees = state.get("associations", {})  # {id_activité: id_séance | "libre"} choisi à la main dans l'app
     runs = sorted([a for a in activities if is_run(a) and act_date(a) >= debut], key=lambda a: a.get("startTimeLocal", ""))
     fcmax = fc_max_of(cfg, runs)
     fc_ef = [round(0.65 * fcmax), round(0.77 * fcmax)] if fcmax else None
@@ -125,7 +126,19 @@ def build(cfg: dict, state: dict, activities: list, laps_by_id: dict, today: dat
         # --- association des sorties aux séances (dans l'ordre où tu les as faites) ---
         week_runs = [a for a in runs if ws <= act_date(a) < we]
         match, libres = {}, []
+        # 1) ce que tu as choisi à la main passe avant tout
+        ids = {s["id"] for s in sessions}
+        auto = []
         for a in week_runs:
+            f = forcees.get(str(a["activityId"]))
+            if f == "libre":
+                libres.append(summary(a) | {"date": act_date(a).isoformat(), "activite_id": a["activityId"]})
+            elif f in ids and f not in match:
+                match[f] = a
+            else:
+                auto.append(a)
+        # 2) le reste est deviné
+        for a in auto:
             laps = laps_by_id.get(str(a["activityId"]), [])
             free = [s for s in sessions if s["id"] not in match and not s.get("optionnelle")]
             dated = [s for s in free if s.get("date") == act_date(a).isoformat()]  # jour de course
@@ -143,7 +156,7 @@ def build(cfg: dict, state: dict, activities: list, laps_by_id: dict, today: dat
             if pick:
                 match[pick["id"]] = a
             else:
-                libres.append(summary(a) | {"date": act_date(a).isoformat()})
+                libres.append(summary(a) | {"date": act_date(a).isoformat(), "activite_id": a["activityId"]})
 
         # --- statut et analyse ---
         for s in sessions:
@@ -239,6 +252,8 @@ def build(cfg: dict, state: dict, activities: list, laps_by_id: dict, today: dat
             "km_prevus": round(sum(s["distance_estimee_km"] for s in main), 1),
             "km_faits": round(done_km, 1),
             "seances": sessions, "libres": libres,
+            "sorties": [{"id": a["activityId"], "date": act_date(a).isoformat(),
+                         "km": round((a.get("distance") or 0) / 1000, 1), "min": round((a.get("duration") or 0) / 60)} for a in week_runs],
         })
         idx += 1
 

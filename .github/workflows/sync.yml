@@ -13,6 +13,10 @@ on:
         description: "Ressenti après une séance (id=facile|ok|dur)"
         required: false
         default: ""
+      association:
+        description: "Corrige l'association : id_activité=id_séance (ou =libre)"
+        required: false
+        default: ""
       date_course:
         description: "Mode : date de course AAAA-MM-JJ, ou « aucune » pour objectif seul"
         required: false
@@ -53,6 +57,7 @@ jobs:
           SEANCE: ${{ github.event.inputs.seance }}
           RESSENTI: ${{ github.event.inputs.ressenti }}
           DATE_COURSE: ${{ github.event.inputs.date_course }}
+          ASSOCIATION: ${{ github.event.inputs.association }}
         run: python -m engine.sync
 
       - name: Enregistrer

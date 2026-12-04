@@ -458,3 +458,10 @@ html[data-theme="techy"] {
 
 /* carte ville sans tracé : format plus bas */
 .mapw { aspect-ratio: 16 / 11 !important; }
+
+/* corriger la séance */
+.assoc { display: block; margin: 18px auto 6px; background: none; border: 0; color: rgba(255, 255, 255, .55); font: 400 11px "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.aopt { text-align: left; background: none; border: 1px solid rgba(255, 255, 255, .18); border-radius: 6px; padding: 14px 16px; color: #fff; cursor: pointer; font: inherit; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.aopt b { font-weight: 500; font-size: 16px; }
+.aopt span { font: 400 10px "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: rgba(255, 255, 255, .5); }
+.aopt:active { border-color: #C9F0FF; }
