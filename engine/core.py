@@ -33,15 +33,31 @@ def is_run(a) -> bool:
 
 
 def guess_type(a, laps, sessions):
-    """Devine à quelle séance correspond une sortie."""
+    """Devine à quelle séance correspond une sortie faite sans passer par la montre."""
     dur = a.get("duration") or 0
     longue = next((s for s in sessions if s["type"] == "longue"), None)
     paces = [l["duration"] / (l["distance"] / 1000) for l in laps if (l.get("distance") or 0) > 150 and l.get("duration")]
-    if paces and len(paces) >= 3 and min(paces) < (sum(paces) / len(paces)) - 25:
-        return "allure"
+    if len(paces) >= 3:
+        moy = sum(paces) / len(paces)
+        rapides = [p for p in paces if p < moy - 25]
+        lents = [p for p in paces if p > moy + 15]
+        # une vraie séance de qualité = plusieurs fractions rapides ET des récups entre elles
+        # (un footing qui accélère progressivement n'a qu'un ou deux tours rapides, sans récup)
+        if len(rapides) >= 2 and lents:
+            return "allure"
     if longue and dur >= 0.8 * longue["duree_estimee_s"]:
         return "longue"
     return "petite"
+
+
+def by_name(a, free):
+    """Séance envoyée sur la montre : le nom de l'activité contient « Stride · <titre> »."""
+    nom = (a.get("activityName") or "").lower()
+    if "stride ·" not in nom and "sub45 ·" not in nom:
+        return None
+    hits = [s for s in free if f"· {s['titre'].lower()}" in nom]
+    # titre le plus long d'abord : « Footing + lignes droites » avant « Footing »
+    return max(hits, key=lambda s: len(s["titre"]), default=None)
 
 
 def fc_max_of(cfg, runs):
@@ -114,7 +130,8 @@ def build(cfg: dict, state: dict, activities: list, laps_by_id: dict, today: dat
             free = [s for s in sessions if s["id"] not in match and not s.get("optionnelle")]
             dated = [s for s in free if s.get("date") == act_date(a).isoformat()]  # jour de course
             g = guess_type(a, laps, sessions)
-            pick = dated[0] if dated else None
+            free_all = [s for s in sessions if s["id"] not in match]
+            pick = by_name(a, free_all) or (dated[0] if dated else None)
             if not pick and free:
                 order = [g] + [t for t in ("petite", "longue", "allure") if t != g]
                 for t in order:
