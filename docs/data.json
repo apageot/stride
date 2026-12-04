@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-04T17:18",
+ "genere_le": "2026-12-04T17:45",
  "aujourdhui": "2026-12-04",
  "objectif": {
   "temps": "45:00",
@@ -1206,7 +1206,21 @@
      "statut": "facultative"
     }
    ],
-   "libres": []
+   "libres": [],
+   "sorties": [
+    {
+     "id": 25109866801,
+     "date": "2026-11-17",
+     "km": 6.1,
+     "min": 41
+    },
+    {
+     "id": 25143459602,
+     "date": "2026-11-20",
+     "km": 8.4,
+     "min": 51
+    }
+   ]
   },
   {
    "num": 2,
@@ -2774,7 +2788,27 @@
      "statut": "facultative"
     }
    ],
-   "libres": []
+   "libres": [],
+   "sorties": [
+    {
+     "id": 25171697732,
+     "date": "2026-11-23",
+     "km": 8.0,
+     "min": 51
+    },
+    {
+     "id": 25197414366,
+     "date": "2026-11-25",
+     "km": 7.2,
+     "min": 46
+    },
+    {
+     "id": 25227156151,
+     "date": "2026-11-28",
+     "km": 8.3,
+     "min": 49
+    }
+   ]
   },
   {
    "num": 3,
@@ -3287,7 +3321,8 @@
         172.0
        ]
       }
-     }
+     },
+     "ressenti": "ok"
     },
     {
      "sous_type": "specifique",
@@ -3860,7 +3895,21 @@
      "statut": "facultative"
     }
    ],
-   "libres": []
+   "libres": [],
+   "sorties": [
+    {
+     "id": 25259368281,
+     "date": "2026-12-01",
+     "km": 10.5,
+     "min": 66
+    },
+    {
+     "id": 25280623217,
+     "date": "2026-12-03",
+     "km": 7.5,
+     "min": 46
+    }
+   ]
   },
   {
    "num": 4,
@@ -3978,7 +4027,8 @@
      "statut": "a_faire"
     }
    ],
-   "libres": []
+   "libres": [],
+   "sorties": []
   }
  ],
  "journal": [
@@ -4025,7 +4075,7 @@
  ],
  "date_course": null,
  "garmin": {
-  "derniere_synchro": "2026-12-04T18:18+01:00",
+  "derniere_synchro": "2026-12-04T18:45+01:00",
   "envoyees": [
    "2026-11-16-allure",
    "2026-11-16-petite",
