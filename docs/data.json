@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-06T14:34",
- "aujourdhui": "2026-12-06",
+ "genere_le": "2026-12-06T23:29",
+ "aujourdhui": "2026-12-07",
  "objectif": {
   "temps": "45:00",
   "distance_km": 10,
@@ -3379,7 +3379,7 @@
      "allegee": false,
      "duree_estimee_s": 3325,
      "distance_estimee_km": 10.0,
-     "statut": "a_faire"
+     "statut": "manquee"
     },
     {
      "sous_type": "ef",
@@ -4029,9 +4029,199 @@
    ],
    "libres": [],
    "sorties": []
+  },
+  {
+   "num": 5,
+   "cycle": 2,
+   "sem_cycle": 1,
+   "debut": "2026-12-14",
+   "fin": "2026-12-20",
+   "label": "VMA",
+   "allegee": false,
+   "km_prevus": 29.1,
+   "km_faits": 0,
+   "seances": [
+    {
+     "sous_type": "ef",
+     "titre": "Footing + lignes droites",
+     "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression. Les lignes droites entretiennent une foulée rapide sans fatiguer.",
+     "pourquoi": "Ajouter du volume facile entre les séances dures, et récupérer de la précédente.",
+     "reussite": "Cardio entre 133 et 158 bpm. Tu dois pouvoir parler en phrases complètes.",
+     "etapes": [
+      {
+       "k": "continu",
+       "duree_s": 2700,
+       "zone": "ef",
+       "allure": null,
+       "label": "45 min en endurance",
+       "fc": [
+        133,
+        158
+       ]
+      },
+      {
+       "k": "repeat",
+       "fois": 6,
+       "etapes": [
+        {
+         "k": "effort",
+         "duree_s": 20,
+         "zone": "libre",
+         "allure": null,
+         "label": "20 s vite et relâché"
+        },
+        {
+         "k": "recup",
+         "duree_s": 40,
+         "zone": null,
+         "allure": null,
+         "label": "40 s trot"
+        }
+       ]
+      }
+     ],
+     "id": "2026-12-14-petite",
+     "type": "petite",
+     "optionnelle": false,
+     "semaine": 5,
+     "cycle": 2,
+     "sem_cycle": 1,
+     "semaine_debut": "2026-12-14",
+     "allegee": false,
+     "duree_estimee_s": 3060,
+     "distance_estimee_km": 8.0,
+     "statut": "a_faire"
+    },
+    {
+     "sous_type": "vma",
+     "titre": "VMA · 10 × 400 m",
+     "travail": "VMA : ta vitesse maximale en aérobie. Plus elle monte, plus l'allure 10 km devient facile.",
+     "pourquoi": "Semaine 1 du cycle : tu es frais, c'est le moment de la séance la plus intense.",
+     "reussite": "Chaque fraction entre 4:17–4:25/km, la dernière aussi rapide que la première.",
+     "etapes": [
+      {
+       "k": "echauffement",
+       "duree_s": 900,
+       "zone": "ef",
+       "allure": null,
+       "label": "15 min d'échauffement"
+      },
+      {
+       "k": "repeat",
+       "fois": 10,
+       "etapes": [
+        {
+         "k": "effort",
+         "distance_m": 400,
+         "zone": "vma",
+         "allure": [
+          265,
+          257
+         ],
+         "label": "400 m"
+        },
+        {
+         "k": "recup",
+         "duree_s": 90,
+         "zone": null,
+         "allure": null,
+         "label": "1:30 trot"
+        }
+       ]
+      },
+      {
+       "k": "retour",
+       "duree_s": 600,
+       "zone": "ef",
+       "allure": null,
+       "label": "10 min de retour au calme"
+      }
+     ],
+     "id": "2026-12-14-allure",
+     "type": "allure",
+     "optionnelle": false,
+     "semaine": 5,
+     "cycle": 2,
+     "sem_cycle": 1,
+     "semaine_debut": "2026-12-14",
+     "allegee": false,
+     "duree_estimee_s": 3444,
+     "distance_estimee_km": 10.0,
+     "statut": "a_faire"
+    },
+    {
+     "sous_type": "ef",
+     "titre": "Sortie longue",
+     "travail": "Endurance : pouvoir tenir 10 km à fond sans faiblir sur la fin.",
+     "pourquoi": "Fin de semaine : on allonge un peu à chaque fois, toujours à allure facile.",
+     "reussite": "Régulier du début à la fin, cardio entre 133 et 158 bpm.",
+     "etapes": [
+      {
+       "k": "continu",
+       "duree_s": 4200,
+       "zone": "ef",
+       "allure": null,
+       "label": "70 min en endurance",
+       "fc": [
+        133,
+        158
+       ]
+      }
+     ],
+     "id": "2026-12-14-longue",
+     "type": "longue",
+     "optionnelle": false,
+     "semaine": 5,
+     "cycle": 2,
+     "sem_cycle": 1,
+     "semaine_debut": "2026-12-14",
+     "allegee": false,
+     "duree_estimee_s": 4200,
+     "distance_estimee_km": 11.1,
+     "statut": "a_faire"
+    },
+    {
+     "sous_type": "ef",
+     "titre": "Footing bonus",
+     "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression.",
+     "pourquoi": "Ajouter du volume facile entre les séances dures, et récupérer de la précédente.",
+     "reussite": "Cardio entre 133 et 158 bpm. Tu dois pouvoir parler en phrases complètes.",
+     "etapes": [
+      {
+       "k": "continu",
+       "duree_s": 1800,
+       "zone": "ef",
+       "allure": null,
+       "label": "30 min en endurance",
+       "fc": [
+        133,
+        158
+       ]
+      }
+     ],
+     "id": "2026-12-14-bonus",
+     "type": "bonus",
+     "optionnelle": true,
+     "semaine": 5,
+     "cycle": 2,
+     "sem_cycle": 1,
+     "semaine_debut": "2026-12-14",
+     "allegee": false,
+     "duree_estimee_s": 1800,
+     "distance_estimee_km": 4.8,
+     "statut": "facultative"
+    }
+   ],
+   "libres": [],
+   "sorties": []
   }
  ],
  "journal": [
+  {
+   "date": "2026-12-06",
+   "texte": "Séance allure 10 km manquée : pas de rattrapage, la prochaine reste au même niveau.",
+   "type": "hold"
+  },
   {
    "date": "2026-12-01",
    "texte": "Sortie longue validée : 70 min la prochaine fois.",
@@ -4075,7 +4265,7 @@
  ],
  "date_course": null,
  "garmin": {
-  "derniere_synchro": "2026-12-06T15:34+01:00",
+  "derniere_synchro": "2026-12-07T00:29+01:00",
   "envoyees": [
    "2026-11-16-allure",
    "2026-11-16-petite",
