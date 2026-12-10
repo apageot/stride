@@ -21,7 +21,7 @@
   let data, wi = 0;
 
   // ---------- séances : type, couleurs, titres ----------
-  const kindOf = (s) => (s.sous_type === "ef" ? s.type : s.sous_type);
+  const kindOf = (s) => (s.sous_type === "ef" ? s.type : s.sous_type === "testfrac" ? "test" : s.sous_type);
   const colorKind = (s) => { const k = kindOf(s); return k === "course" ? "test" : k === "bonus" ? "petite" : k; };
   const theme = (s) => { const k = colorKind(s); return `--tbg:var(--c-${k});--tfg:var(--f-${k});--ik:var(--i-${k})`; };
   function titleParts(s) {

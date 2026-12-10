@@ -118,7 +118,8 @@ def build(cfg: dict, state: dict, activities: list, laps_by_id: dict, today: dat
             sessions = copy.deepcopy(frozen[ws.isoformat()])
         else:
             sessions = P.generate_week(ws, idx, {"zones": z, "niveaux": dict(ctx["niveaux"]), "obj_pace": obj_pace,
-                                                 "allegee_forcee": forcee}, cfg)
+                                                 "allegee_forcee": forcee,
+                                                 "p5k": predict_time(ctx["vdot"], 5000) / 5}, cfg)
         for s in sessions:
             for k in ("statut", "analyse", "activite_id", "date_realisee", "ressenti"):
                 s.pop(k, None)
@@ -187,6 +188,16 @@ def build(cfg: dict, state: dict, activities: list, laps_by_id: dict, today: dat
             v = s.get("analyse", {}).get("verdict")
             st = s["sous_type"]
             if s["type"] == "bonus":
+                continue
+            if st == "testfrac":
+                an = s.get("analyse") or {}
+                if an.get("vdot") and v in ("reussie", "correcte"):
+                    before, after = set_vdot(max(an["vdot"], ctx["vdot"] - 1.0), d)
+                    sens = "passe" if after < before else "s'ajuste"
+                    log(d, f"Test 5 × 1 km : ton niveau {sens} à {fmt_time(after)} sur 10 km. Toutes les allures sont mises à jour.",
+                        "up" if after < before else "info")
+                elif s["statut"] == "faite":
+                    log(d, "Test fractionné incomplet : on garde les allures actuelles.", "hold")
                 continue
             if st in ("test", "course"):
                 if v == "reussie":

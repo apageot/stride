@@ -178,6 +178,18 @@ def analyze(session, act, laps):
     st = session["sous_type"]
     if st in ("test", "course"):
         a = _timed(session, act, laps)
+    elif st == "testfrac":
+        a = _quality(session, act, laps)
+        tours = a.get("tours") or []
+        if len(tours) >= 4:
+            moy = sum(t["allure_s"] for t in tours) / len(tours)
+            # 1 km avec 2 min de récup ≈ un poil plus rapide qu'un 5 km d'une traite : +3 s/km
+            eq = (moy + 3) * 5
+            a["vdot"] = round(vdot_from_race(5000, eq), 2)
+            a["chrono_s"] = round(eq)
+            if a["verdict"] == "correcte" and all(t["statut"] != "lent" for t in tours):
+                a["verdict"] = "reussie"  # plus vite que la cible = tu as progressé
+            a["points"].insert(0, f"Équivaut à environ {fmt_time(eq)} sur 5 km.")
     elif st == "ef":
         a = _easy(session, act, laps)
     else:

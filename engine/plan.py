@@ -164,6 +164,21 @@ def test5k(z):
     }
 
 
+def test_fractionne(z, p5k):
+    """Test « fractionné » : 5 × 1 km à ton allure 5 km actuelle. Moins dur mentalement qu'un 5 km à fond,
+    et la moyenne des fractions suffit à recalculer ton niveau."""
+    cible = [round(p5k + 4), round(p5k - 4)]
+    return {
+        "sous_type": "testfrac",
+        "titre": "Test · 5 × 1 km",
+        "travail": "Mesurer ton niveau sans courir 5 km à fond.",
+        "pourquoi": "Semaine allégée : tu arrives reposé, la mesure sera fiable.",
+        "reussite": "Les 5 fractions régulières, à l'allure de ton 5 km. Si tu te sens bien, accélère sur les 2 dernières : ça comptera.",
+        "etapes": _intervals(15, [st_rep(5, [st_dist("effort", 1000, "vma", cible, "1 km allure 5 km"),
+                                            st_time("recup", 120, None, None, "2 min trot")])], 10),
+    }
+
+
 def rappel(z):
     s = specifique(0, z, (z["specifique"][0] + z["specifique"][1]) / 2)
     s["etapes"] = _intervals(15, [st_rep(3, [st_dist("effort", 1000, "specifique", z["specifique"], "1 km"),
@@ -211,7 +226,7 @@ def generate_week(week_start: date, idx: int, ctx: dict, cfg: dict) -> list:
         elif slot == "longue":
             s = longue(nv["longue"], z, allegee)
         elif sem == 4 and test_cycle and not ctx.get("allegee_forcee") and not pre_race:
-            s = test5k(z)
+            s = test_fractionne(z, ctx["p5k"]) if ctx.get("p5k") else test5k(z)
         else:
             q = QUALITE[min(sem, 3) - 1]
             n = nv[q] - (1 if allegee else 0)
