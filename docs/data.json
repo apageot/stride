@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T08:55",
+ "genere_le": "2026-12-10T16:07",
  "aujourdhui": "2026-12-10",
  "objectif": {
   "temps": "45:00",
@@ -3917,9 +3917,9 @@
    "sem_cycle": 4,
    "debut": "2026-12-07",
    "fin": "2026-12-13",
-   "label": "Allégée + test",
+   "label": "Allégée",
    "allegee": true,
-   "km_prevus": 21.7,
+   "km_prevus": 23.0,
    "km_faits": 7.7,
    "seances": [
     {
@@ -3954,26 +3954,41 @@
      "statut": "a_faire"
     },
     {
-     "sous_type": "test",
-     "titre": "Test 5 km",
-     "travail": "Mesurer ton niveau pour recalculer toutes tes allures.",
-     "pourquoi": "Semaine allégée : tu arrives reposé, le chrono sera fiable.",
-     "reussite": "Premier km prudent, puis accélère. Après l'échauffement, appuie sur Tour pour lancer les 5 km.",
+     "sous_type": "testfrac",
+     "titre": "Test · 5 × 1 km",
+     "travail": "Mesurer ton niveau sans courir 5 km à fond.",
+     "pourquoi": "Semaine allégée : tu arrives reposé, la mesure sera fiable.",
+     "reussite": "Les 5 fractions régulières, à l'allure de ton 5 km. Si tu te sens bien, accélère sur les 2 dernières : ça comptera.",
      "etapes": [
       {
        "k": "echauffement",
        "duree_s": 900,
        "zone": "ef",
        "allure": null,
-       "label": "15 min d'échauffement, puis Tour",
-       "fin_tour": true
+       "label": "15 min d'échauffement"
       },
       {
-       "k": "effort",
-       "distance_m": 5000,
-       "zone": "test",
-       "allure": null,
-       "label": "5 km à fond"
+       "k": "repeat",
+       "fois": 5,
+       "etapes": [
+        {
+         "k": "effort",
+         "distance_m": 1000,
+         "zone": "vma",
+         "allure": [
+          271,
+          263
+         ],
+         "label": "1 km allure 5 km"
+        },
+        {
+         "k": "recup",
+         "duree_s": 120,
+         "zone": null,
+         "allure": null,
+         "label": "2 min trot"
+        }
+       ]
       },
       {
        "k": "retour",
@@ -3991,8 +4006,8 @@
      "sem_cycle": 4,
      "semaine_debut": "2026-12-07",
      "allegee": true,
-     "duree_estimee_s": 2825,
-     "distance_estimee_km": 9.0,
+     "duree_estimee_s": 3435,
+     "distance_estimee_km": 10.3,
      "statut": "a_faire"
     },
     {
@@ -4721,7 +4736,7 @@
  ],
  "date_course": null,
  "garmin": {
-  "derniere_synchro": "2026-12-10T09:55+01:00",
+  "derniere_synchro": "2026-12-10T17:07+01:00",
   "envoyees": [
    "2026-11-16-allure",
    "2026-11-16-petite",
