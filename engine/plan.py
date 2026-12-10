@@ -252,7 +252,7 @@ def week_label(sessions) -> str:
     st = {s["sous_type"] for s in sessions}
     if "course" in st:
         return "Semaine de course"
-    if "test" in st:
+    if "test" in st or "testfrac" in st:
         return "Allégée + test"
     if any(s.get("allegee") for s in sessions):
         return "Allégée"
