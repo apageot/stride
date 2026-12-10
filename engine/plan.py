@@ -209,7 +209,7 @@ def generate_week(week_start: date, idx: int, ctx: dict, cfg: dict) -> list:
     z, nv = ctx["zones"], ctx["niveaux"]
     sem = idx % 4 + 1
     cycle = idx // 4 + 1
-    test_cycle = cycle % 2 == 1  # vrai test 5 km toutes les 8 semaines (cycles 1, 3, 5…)
+    test_cycle = cycle % 3 == 1  # un test par saison : toutes les 12 semaines (cycles 1, 4, 7…)
     race = date.fromisoformat(cfg["date_course"]) if cfg.get("date_course") else None
     race_week = race and week_start <= race < week_start + timedelta(days=7)
     pre_race = race and week_start + timedelta(days=7) <= race < week_start + timedelta(days=14)

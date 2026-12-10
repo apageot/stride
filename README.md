@@ -12,7 +12,7 @@ Ton coach running perso : un plan qui s'adapte, des séances qui arrivent toutes
   S'y ajoute un footing bonus facultatif, jamais compté comme manqué. Chaque sortie Garmin est associée automatiquement à la séance qui lui ressemble : fractionné → séance clé, sortie longue en durée → sortie longue, sinon → footing.
 - **Plan** : des cycles de 4 semaines.
   - Séance clé : VMA (semaine 1), puis seuil (semaine 2), puis allure 10 km (semaine 3).
-  - Semaine 4 : semaine allégée. Un cycle sur deux, elle contient un test sur 5 km (soit toutes les 8 semaines).
+  - Semaine 4 : semaine allégée. Un cycle sur trois, elle contient un test 5 × 1 km (soit une fois par saison, toutes les 12 semaines).
 - **Allures** :
   - elles sont calculées à partir de tes chronos, puis mises à jour par les tests et par tes fractions réussies (seulement à la hausse) ;
   - les séances allure 10 km partent de ton allure actuelle et se rapprochent de 4:30/km à chaque cycle.
