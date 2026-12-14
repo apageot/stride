@@ -522,6 +522,124 @@
     "duree_estimee_s": 1800,
     "distance_estimee_km": 4.8
    }
+  ],
+  "2026-12-07": [
+   {
+    "id": "2026-12-07-petite",
+    "type": "petite",
+    "sous_type": "ef",
+    "titre": "Footing",
+    "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression.",
+    "pourquoi": "Semaine allégée : on garde le rythme sans charger.",
+    "reussite": "Cardio entre 133 et 158 bpm. Tu dois pouvoir parler en phrases complètes.",
+    "etapes": [
+     {
+      "k": "continu",
+      "duree_s": 1800,
+      "zone": "ef",
+      "allure": null,
+      "label": "30 min en endurance",
+      "fc": [
+       133,
+       158
+      ]
+     }
+    ],
+    "semaine": 4,
+    "cycle": 1,
+    "sem_cycle": 4,
+    "semaine_debut": "2026-12-07",
+    "allegee": true,
+    "optionnelle": false,
+    "duree_estimee_s": 1800,
+    "distance_estimee_km": 4.8
+   },
+   {
+    "id": "2026-12-07-allure",
+    "type": "allure",
+    "sous_type": "testfrac",
+    "titre": "Test · 5 × 1 km",
+    "travail": "Mesurer ton niveau sans courir 5 km à fond.",
+    "pourquoi": "Semaine allégée : tu arrives reposé, la mesure sera fiable.",
+    "reussite": "Les 5 fractions régulières, à l'allure de ton 5 km. Si tu te sens bien, accélère sur les 2 dernières : ça comptera.",
+    "etapes": [
+     {
+      "k": "echauffement",
+      "duree_s": 900,
+      "zone": "ef",
+      "allure": null,
+      "label": "15 min d'échauffement"
+     },
+     {
+      "k": "repeat",
+      "fois": 5,
+      "etapes": [
+       {
+        "k": "effort",
+        "distance_m": 1000,
+        "zone": "vma",
+        "allure": [
+         271,
+         263
+        ],
+        "label": "1 km allure 5 km"
+       },
+       {
+        "k": "recup",
+        "duree_s": 120,
+        "zone": null,
+        "allure": null,
+        "label": "2 min trot"
+       }
+      ]
+     },
+     {
+      "k": "retour",
+      "duree_s": 600,
+      "zone": "ef",
+      "allure": null,
+      "label": "10 min de retour au calme"
+     }
+    ],
+    "semaine": 4,
+    "cycle": 1,
+    "sem_cycle": 4,
+    "semaine_debut": "2026-12-07",
+    "allegee": true,
+    "optionnelle": false,
+    "duree_estimee_s": 3435,
+    "distance_estimee_km": 10.3
+   },
+   {
+    "id": "2026-12-07-longue",
+    "type": "longue",
+    "sous_type": "ef",
+    "titre": "Sortie longue",
+    "travail": "Endurance : pouvoir tenir 10 km à fond sans faiblir sur la fin.",
+    "pourquoi": "Semaine allégée : sortie raccourcie, le corps assimile.",
+    "reussite": "Régulier du début à la fin, cardio entre 133 et 158 bpm.",
+    "etapes": [
+     {
+      "k": "continu",
+      "duree_s": 3000,
+      "zone": "ef",
+      "allure": null,
+      "label": "50 min en endurance",
+      "fc": [
+       133,
+       158
+      ]
+     }
+    ],
+    "semaine": 4,
+    "cycle": 1,
+    "sem_cycle": 4,
+    "semaine_debut": "2026-12-07",
+    "allegee": true,
+    "optionnelle": false,
+    "duree_estimee_s": 3000,
+    "distance_estimee_km": 7.9
+   }
   ]
  }
 }
