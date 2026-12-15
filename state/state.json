@@ -1,15 +1,5 @@
 {
  "garmin": {
-  "2026-11-16-petite": {
-   "workout_id": 1765659182,
-   "hash": "6b68348a91ed",
-   "semaine": "2026-11-16"
-  },
-  "2026-11-16-allure": {
-   "workout_id": 1768050630,
-   "hash": "3d3807d3d37f",
-   "semaine": "2026-11-16"
-  },
   "2026-11-23-petite": {
    "workout_id": 1771606811,
    "hash": "bbe056ed5431",

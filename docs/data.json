@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-14T09:02",
- "aujourdhui": "2026-12-14",
+ "genere_le": "2026-12-15T08:48",
+ "aujourdhui": "2026-12-15",
  "objectif": {
   "temps": "45:00",
   "distance_km": 10,
@@ -3923,6 +3923,8 @@
    "km_faits": 22.8,
    "seances": [
     {
+     "id": "2026-12-07-petite",
+     "type": "petite",
      "sous_type": "ef",
      "titre": "Footing",
      "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression.",
@@ -3941,14 +3943,12 @@
        ]
       }
      ],
-     "id": "2026-12-07-petite",
-     "type": "petite",
-     "optionnelle": false,
      "semaine": 4,
      "cycle": 1,
      "sem_cycle": 4,
      "semaine_debut": "2026-12-07",
      "allegee": true,
+     "optionnelle": false,
      "duree_estimee_s": 1800,
      "distance_estimee_km": 4.8,
      "statut": "faite",
@@ -4403,6 +4403,8 @@
      }
     },
     {
+     "id": "2026-12-07-allure",
+     "type": "allure",
      "sous_type": "testfrac",
      "titre": "Test · 5 × 1 km",
      "travail": "Mesurer ton niveau sans courir 5 km à fond.",
@@ -4447,14 +4449,12 @@
        "label": "10 min de retour au calme"
       }
      ],
-     "id": "2026-12-07-allure",
-     "type": "allure",
-     "optionnelle": false,
      "semaine": 4,
      "cycle": 1,
      "sem_cycle": 4,
      "semaine_debut": "2026-12-07",
      "allegee": true,
+     "optionnelle": false,
      "duree_estimee_s": 3435,
      "distance_estimee_km": 10.3,
      "statut": "faite",
@@ -4966,6 +4966,8 @@
      }
     },
     {
+     "id": "2026-12-07-longue",
+     "type": "longue",
      "sous_type": "ef",
      "titre": "Sortie longue",
      "travail": "Endurance : pouvoir tenir 10 km à fond sans faiblir sur la fin.",
@@ -4984,14 +4986,12 @@
        ]
       }
      ],
-     "id": "2026-12-07-longue",
-     "type": "longue",
-     "optionnelle": false,
      "semaine": 4,
      "cycle": 1,
      "sem_cycle": 4,
      "semaine_debut": "2026-12-07",
      "allegee": true,
+     "optionnelle": false,
      "duree_estimee_s": 3000,
      "distance_estimee_km": 7.9,
      "statut": "faite",
@@ -5898,10 +5898,8 @@
  ],
  "date_course": null,
  "garmin": {
-  "derniere_synchro": "2026-12-14T10:02+01:00",
+  "derniere_synchro": "2026-12-15T09:48+01:00",
   "envoyees": [
-   "2026-11-16-allure",
-   "2026-11-16-petite",
    "2026-11-23-allure",
    "2026-11-23-petite",
    "2026-11-30-petite",
