@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-18T19:05",
- "aujourdhui": "2026-12-18",
+ "genere_le": "2026-12-18T23:46",
+ "aujourdhui": "2026-12-19",
  "objectif": {
   "temps": "45:00",
   "distance_km": 10,
@@ -5898,7 +5898,7 @@
  ],
  "date_course": null,
  "garmin": {
-  "derniere_synchro": "2026-12-18T20:05+01:00",
+  "derniere_synchro": "2026-12-19T00:46+01:00",
   "envoyees": [
    "2026-11-23-allure",
    "2026-11-23-petite",
