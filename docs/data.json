@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T13:21",
+ "genere_le": "2026-12-21T16:03",
  "aujourdhui": "2026-12-21",
  "objectif": {
   "temps": "45:00",
@@ -5481,6 +5481,8 @@
    "km_faits": 7.2,
    "seances": [
     {
+     "id": "2026-12-14-petite",
+     "type": "petite",
      "sous_type": "ef",
      "titre": "Footing + lignes droites",
      "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression. Les lignes droites entretiennent une foulée rapide sans fatiguer.",
@@ -5519,14 +5521,12 @@
        ]
       }
      ],
-     "id": "2026-12-14-petite",
-     "type": "petite",
-     "optionnelle": false,
      "semaine": 5,
      "cycle": 2,
      "sem_cycle": 1,
      "semaine_debut": "2026-12-14",
      "allegee": false,
+     "optionnelle": false,
      "duree_estimee_s": 3060,
      "distance_estimee_km": 7.9,
      "statut": "faite",
@@ -5983,6 +5983,8 @@
      }
     },
     {
+     "id": "2026-12-14-allure",
+     "type": "allure",
      "sous_type": "vma",
      "titre": "VMA · 10 × 400 m",
      "travail": "VMA : ta vitesse maximale en aérobie. Plus elle monte, plus l'allure 10 km devient facile.",
@@ -6027,19 +6029,19 @@
        "label": "10 min de retour au calme"
       }
      ],
-     "id": "2026-12-14-allure",
-     "type": "allure",
-     "optionnelle": false,
      "semaine": 5,
      "cycle": 2,
      "sem_cycle": 1,
      "semaine_debut": "2026-12-14",
      "allegee": false,
+     "optionnelle": false,
      "duree_estimee_s": 3456,
      "distance_estimee_km": 10.0,
      "statut": "manquee"
     },
     {
+     "id": "2026-12-14-longue",
+     "type": "longue",
      "sous_type": "ef",
      "titre": "Sortie longue",
      "travail": "Endurance : pouvoir tenir 10 km à fond sans faiblir sur la fin.",
@@ -6058,19 +6060,19 @@
        ]
       }
      ],
-     "id": "2026-12-14-longue",
-     "type": "longue",
-     "optionnelle": false,
      "semaine": 5,
      "cycle": 2,
      "sem_cycle": 1,
      "semaine_debut": "2026-12-14",
      "allegee": false,
+     "optionnelle": false,
      "duree_estimee_s": 4200,
      "distance_estimee_km": 11.0,
      "statut": "manquee"
     },
     {
+     "id": "2026-12-14-bonus",
+     "type": "bonus",
      "sous_type": "ef",
      "titre": "Footing bonus",
      "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression.",
@@ -6089,14 +6091,12 @@
        ]
       }
      ],
-     "id": "2026-12-14-bonus",
-     "type": "bonus",
-     "optionnelle": true,
      "semaine": 5,
      "cycle": 2,
      "sem_cycle": 1,
      "semaine_debut": "2026-12-14",
      "allegee": false,
+     "optionnelle": true,
      "duree_estimee_s": 1800,
      "distance_estimee_km": 4.7,
      "statut": "facultative"
@@ -6551,7 +6551,7 @@
  ],
  "date_course": null,
  "garmin": {
-  "derniere_synchro": "2026-12-21T14:21+01:00",
+  "derniere_synchro": "2026-12-21T17:03+01:00",
   "envoyees": [
    "2026-11-23-allure",
    "2026-11-23-petite",
