@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-20T20:37",
- "aujourdhui": "2026-12-20",
+ "genere_le": "2026-12-21T13:21",
+ "aujourdhui": "2026-12-21",
  "objectif": {
   "temps": "45:00",
   "distance_km": 10,
@@ -6037,7 +6037,7 @@
      "allegee": false,
      "duree_estimee_s": 3456,
      "distance_estimee_km": 10.0,
-     "statut": "a_faire"
+     "statut": "manquee"
     },
     {
      "sous_type": "ef",
@@ -6068,7 +6068,7 @@
      "allegee": false,
      "duree_estimee_s": 4200,
      "distance_estimee_km": 11.0,
-     "statut": "a_faire"
+     "statut": "manquee"
     },
     {
      "sous_type": "ef",
@@ -6296,9 +6296,204 @@
    ],
    "libres": [],
    "sorties": []
+  },
+  {
+   "num": 7,
+   "cycle": 2,
+   "sem_cycle": 3,
+   "debut": "2026-12-28",
+   "fin": "2027-01-03",
+   "label": "Allure 10 km",
+   "allegee": false,
+   "km_prevus": 28.8,
+   "km_faits": 0,
+   "seances": [
+    {
+     "sous_type": "ef",
+     "titre": "Footing + lignes droites",
+     "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression. Les lignes droites entretiennent une foulée rapide sans fatiguer.",
+     "pourquoi": "Ajouter du volume facile entre les séances dures, et récupérer de la précédente.",
+     "reussite": "Cardio entre 133 et 158 bpm. Tu dois pouvoir parler en phrases complètes.",
+     "etapes": [
+      {
+       "k": "continu",
+       "duree_s": 2700,
+       "zone": "ef",
+       "allure": null,
+       "label": "45 min en endurance",
+       "fc": [
+        133,
+        158
+       ]
+      },
+      {
+       "k": "repeat",
+       "fois": 6,
+       "etapes": [
+        {
+         "k": "effort",
+         "duree_s": 20,
+         "zone": "libre",
+         "allure": null,
+         "label": "20 s vite et relâché"
+        },
+        {
+         "k": "recup",
+         "duree_s": 40,
+         "zone": null,
+         "allure": null,
+         "label": "40 s trot"
+        }
+       ]
+      }
+     ],
+     "id": "2026-12-28-petite",
+     "type": "petite",
+     "optionnelle": false,
+     "semaine": 7,
+     "cycle": 2,
+     "sem_cycle": 3,
+     "semaine_debut": "2026-12-28",
+     "allegee": false,
+     "duree_estimee_s": 3060,
+     "distance_estimee_km": 7.9,
+     "statut": "a_faire"
+    },
+    {
+     "sous_type": "specifique",
+     "titre": "Allure 10 km · 5 × 1 km",
+     "travail": "Allure 10 km : on se rapproche cycle après cycle de l'allure objectif (4:30/km).",
+     "pourquoi": "Semaine 3 du cycle : on transforme la VMA et le seuil en vitesse de course.",
+     "reussite": "Fractions entre 4:34–4:40/km. Plus vite ne sert à rien, on cherche la précision.",
+     "etapes": [
+      {
+       "k": "echauffement",
+       "duree_s": 900,
+       "zone": "ef",
+       "allure": null,
+       "label": "15 min d'échauffement"
+      },
+      {
+       "k": "repeat",
+       "fois": 5,
+       "etapes": [
+        {
+         "k": "effort",
+         "distance_m": 1000,
+         "zone": "specifique",
+         "allure": [
+          280,
+          274
+         ],
+         "label": "1 km"
+        },
+        {
+         "k": "recup",
+         "duree_s": 90,
+         "zone": null,
+         "allure": null,
+         "label": "1:30 trot"
+        }
+       ]
+      },
+      {
+       "k": "retour",
+       "duree_s": 600,
+       "zone": "ef",
+       "allure": null,
+       "label": "10 min de retour au calme"
+      }
+     ],
+     "id": "2026-12-28-allure",
+     "type": "allure",
+     "optionnelle": false,
+     "semaine": 7,
+     "cycle": 2,
+     "sem_cycle": 3,
+     "semaine_debut": "2026-12-28",
+     "allegee": false,
+     "duree_estimee_s": 3335,
+     "distance_estimee_km": 9.9,
+     "statut": "a_faire"
+    },
+    {
+     "sous_type": "ef",
+     "titre": "Sortie longue",
+     "travail": "Endurance : pouvoir tenir 10 km à fond sans faiblir sur la fin.",
+     "pourquoi": "Fin de semaine : on allonge un peu à chaque fois, toujours à allure facile.",
+     "reussite": "Régulier du début à la fin, cardio entre 133 et 158 bpm.",
+     "etapes": [
+      {
+       "k": "continu",
+       "duree_s": 4200,
+       "zone": "ef",
+       "allure": null,
+       "label": "70 min en endurance",
+       "fc": [
+        133,
+        158
+       ]
+      }
+     ],
+     "id": "2026-12-28-longue",
+     "type": "longue",
+     "optionnelle": false,
+     "semaine": 7,
+     "cycle": 2,
+     "sem_cycle": 3,
+     "semaine_debut": "2026-12-28",
+     "allegee": false,
+     "duree_estimee_s": 4200,
+     "distance_estimee_km": 11.0,
+     "statut": "a_faire"
+    },
+    {
+     "sous_type": "ef",
+     "titre": "Footing bonus",
+     "travail": "Endurance fondamentale : le fond (cœur, capillaires, tendons). C'est là que se fait l'essentiel de la progression.",
+     "pourquoi": "Ajouter du volume facile entre les séances dures, et récupérer de la précédente.",
+     "reussite": "Cardio entre 133 et 158 bpm. Tu dois pouvoir parler en phrases complètes.",
+     "etapes": [
+      {
+       "k": "continu",
+       "duree_s": 1800,
+       "zone": "ef",
+       "allure": null,
+       "label": "30 min en endurance",
+       "fc": [
+        133,
+        158
+       ]
+      }
+     ],
+     "id": "2026-12-28-bonus",
+     "type": "bonus",
+     "optionnelle": true,
+     "semaine": 7,
+     "cycle": 2,
+     "sem_cycle": 3,
+     "semaine_debut": "2026-12-28",
+     "allegee": false,
+     "duree_estimee_s": 1800,
+     "distance_estimee_km": 4.7,
+     "statut": "facultative"
+    }
+   ],
+   "libres": [],
+   "sorties": []
   }
  ],
  "journal": [
+  {
+   "date": "2026-12-20",
+   "texte": "Sortie longue manquée : pas de rattrapage, on reprend normalement.",
+   "type": "hold"
+  },
+  {
+   "date": "2026-12-20",
+   "texte": "Séance VMA manquée : pas de rattrapage, la prochaine reste au même niveau.",
+   "type": "hold"
+  },
   {
    "date": "2026-12-12",
    "texte": "Test 5 × 1 km : ton niveau s'ajuste à 46:46 sur 10 km. Toutes les allures sont mises à jour.",
@@ -6356,7 +6551,7 @@
  ],
  "date_course": null,
  "garmin": {
-  "derniere_synchro": "2026-12-20T21:37+01:00",
+  "derniere_synchro": "2026-12-21T14:21+01:00",
   "envoyees": [
    "2026-11-23-allure",
    "2026-11-23-petite",
